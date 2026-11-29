@@ -32,7 +32,7 @@
 
 - Issue #1：<https://github.com/gaojiayi0625/FDE/issues/1>
 - PR #2：<https://github.com/gaojiayi0625/FDE/pull/2>
-- 在线 Demo：<https://sonnyboy061117-cmd.github.io/huaheng-order-change-impact-demo/>
+- 在线 Demo：<https://gaojiayi0625.github.io/FDE/>
 
 ## 5. 交付内容
 
